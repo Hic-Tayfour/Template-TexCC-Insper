@@ -1,0 +1,325 @@
+\documentclass[aspectratio=169]{if-beamer}
+
+\title{Tema do TCC}
+\author{Nome do(a) Aluno(a)}
+\orientador{Nome do(a) Orientador(a)}
+\date{}
+
+\newcommand{\modeloTexto}{%
+  Lorem ipsum dolor sit amet. Non vitae galisum est galisum quasi et laborum
+  veritatis! Ut fuga delectus ut facilis temporibus sit sapiente incidunt eum
+  vero explicabo et dolores consequatur et expedita porro qui nihil optio.
+  Qui quae adipisci ut architecto quae non eligendi iusto aut delectus
+  voluptatum ex assumenda eius. Sit consequatur dolor sed nostrum sint ea
+  voluptas dolorem quo ratione sint rem enim consequatur non facilis
+  necessitatibus ut voluptas dolore?
+}
+
+\newcommand{\modeloTextoCurto}{%
+  Lorem ipsum dolor sit amet. Non vitae galisum est galisum quasi et laborum
+  veritatis! Ut fuga delectus ut facilis temporibus sit sapiente incidunt eum
+  vero explicabo et dolores consequatur et expedita porro qui nihil optio.
+}
+
+\newcommand{\modeloTextoImagemDupla}{%
+  \modeloTextoCurto\space
+  Qui quae adipisci ut architecto quae non eligendi iusto aut delectus
+  voluptatum ex assumenda eius.
+}
+
+\newcommand{\modeloItemUm}{%
+  Lorem ipsum dolor sit amet. Non vitae galisum est galisum quasi et laborum
+  veritatis! Ut fuga delectus ut facilis temporibus sit sapiente incidunt eum
+  vero explicabo et dolores consequatur et expedita porro qui nihil optio.
+}
+
+\newcommand{\modeloItemDois}{%
+  Qui quae adipisci ut architecto quae non eligendi iusto aut delectus
+  voluptatum ex assumenda eius.
+}
+
+\newcommand{\modeloItemTres}{%
+  Lorem ipsum dolor sit amet. Non vitae galisum est galisum quasi et laborum.
+}
+
+\begin{document}
+
+% 1. Capa --------------------------------------------------------------------
+\begin{frame}[plain]
+  \titlepage
+\end{frame}
+
+% 2. Duas colunas -------------------------------------------------------------
+\begin{frame}[t]{Texto em colunas}
+  \framesubtitle{Texto em colunas}
+
+  \insperTwoColumns
+    {\RaggedRight\modeloTexto}
+    {\RaggedRight\modeloTexto}
+\end{frame}
+
+% 3. Duas listas numeradas ----------------------------------------------------
+\begin{frame}[t]{Texto + Bullets (1)}
+  \framesubtitle{Texto + Bullets (1)}
+
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{.445\textwidth}
+      \begin{enumerate}
+        \item \modeloItemUm
+        \item \modeloItemDois
+        \item \modeloItemTres
+      \end{enumerate}
+    \end{column}
+    \begin{column}{.445\textwidth}
+      \begin{enumerate}
+        \item \modeloItemUm
+        \item \modeloItemDois
+        \item \modeloItemTres
+      \end{enumerate}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% 4. Guia de uso no Overleaf --------------------------------------------------
+\begin{frame}[t]{Como usar no Overleaf}
+  \framesubtitle{Guia rápido}
+
+  No Overleaf, edite o conteúdo em \texttt{main.tex}; os estilos do projeto
+  ficam em \texttt{if-beamer.cls}.
+
+  \vspace{2mm}
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{.445\textwidth}
+      \begin{enumerate}
+        \item \textbf{Importe o projeto}\\
+          Carregue o arquivo compactado ou faça uma cópia do projeto.
+
+        \item \textbf{Edite o \texttt{main.tex}}\\
+          Altere os metadados e escreva o conteúdo dos \texttt{frames}.
+
+        \item \textbf{Compile e apresente}\\
+          Clique em \textit{Recompile} para atualizar, apresentar ou baixar o
+          PDF.
+      \end{enumerate}
+    \end{column}
+
+    \begin{column}{.445\textwidth}
+      \begin{block}{Estrutura mínima}
+        {\ttfamily\scriptsize
+          \textbackslash documentclass\{if-beamer\}\par
+          \medskip
+          \textbackslash title\{Título do TCC\}\par
+          \textbackslash author\{Nome do aluno\}\par
+          \textbackslash orientador\{Nome do orientador\}\par
+          \medskip
+          \textbackslash begin\{document\}\par
+          \textbackslash begin\{frame\}\{Título\}\par
+          \hspace*{3mm}Conteúdo do slide\par
+          \textbackslash end\{frame\}\par
+          \textbackslash end\{document\}
+        }
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% 5. Repetição do layout de colunas ------------------------------------------
+\begin{frame}[t]{Texto em colunas}
+  \framesubtitle{Texto em colunas}
+
+  \insperTwoColumns
+    {\RaggedRight\modeloTexto}
+    {\RaggedRight\modeloTexto}
+\end{frame}
+
+% 6. Imagem à esquerda + duas colunas de texto -------------------------------
+\begin{frame}[t]{Texto em colunas + Imagem (2)}
+  \framesubtitle{Texto em colunas + Imagem (2)}
+
+  \insperImageLeftTwoColumns
+    {slide06_Imagem_8_image12_crop.png}
+    {\modeloTextoImagemDupla}
+    {\modeloTextoImagemDupla}
+\end{frame}
+
+% 7. Texto à esquerda + imagem à direita -------------------------------------
+\begin{frame}[t]{Texto + Imagem (direita)}
+  \framesubtitle{Texto + Imagem (direita)}
+
+  \insperTextImageRight
+    {\modeloTexto\par\medskip\modeloTextoCurto}
+    {slide07_Imagem_3_image13_crop.png}
+\end{frame}
+
+% 8. Listas numeradas reutilizando o estilo ----------------------------------
+\begin{frame}[t]{Texto + Bullets (1)}
+  \framesubtitle{Texto + Bullets (1)}
+
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{.445\textwidth}
+      \begin{enumerate}
+        \item \modeloItemUm
+        \item \modeloItemDois
+        \item \modeloItemTres
+      \end{enumerate}
+    \end{column}
+    \begin{column}{.445\textwidth}
+      \begin{enumerate}
+        \item \modeloItemUm
+        \item \modeloItemDois
+        \item \modeloItemTres
+      \end{enumerate}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% 9. Referências --------------------------------------------------------------
+\begin{frame}[t]{Referências}
+  \framesubtitle{Referências}
+
+  \begin{itemize}
+    \item Autor, A. (2026). \textit{Título da referência}.
+      Editora ou periódico.
+    \item Autor, B. (2026). \textit{Outro trabalho relevante}.
+      Editora ou periódico.
+    \item Autor, C. (2026). \textit{Base metodológica}.
+      Editora ou periódico.
+  \end{itemize}
+\end{frame}
+
+% 10. Encerramento ------------------------------------------------------------
+\begin{frame}[t]{Obrigado!}
+  \framesubtitle{Obrigado}
+
+  \insperThankImage{slide10_Imagem_4_image14_crop.png}
+\end{frame}
+
+% 11. Outra aplicação de listas ----------------------------------------------
+\begin{frame}[t]{Texto + Bullets (1)}
+  \framesubtitle{Texto + Bullets (1)}
+
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{.445\textwidth}
+      \begin{enumerate}
+        \item \modeloItemUm
+        \item \modeloItemDois
+        \item \modeloItemTres
+      \end{enumerate}
+    \end{column}
+    \begin{column}{.445\textwidth}
+      \begin{enumerate}
+        \item \modeloItemUm
+        \item \modeloItemDois
+        \item \modeloItemTres
+      \end{enumerate}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% 12. Caixas importantes ------------------------------------------------------
+\begin{frame}[t]{Caixas importantes}
+  \framesubtitle{Caixas importantes}
+
+  \insperImportantLayout{%
+      \insperlabel{image15.png}{Saiba mais}
+      \insperlabel{image17.png}{Importante}
+      \insperlabel{image19.png}{Para pensar}
+      \insperlabel{image21.png}{Na prática}
+    }{%
+      \begin{inspercallout}[height=.493\paperheight]{Saiba mais}
+        Non vitae galisum est galisum quasi et laborum veritatis. Ut fuga
+        delectus ut facilis temporibus sit sapiente incidunt eum vero
+        explicabo et dolores consequatur.
+
+        \medskip
+        Qui quae adipisci ut architecto quae non eligendi iusto aut delectus
+        voluptatum ex assumenda eius. Sit consequatur dolor sed nostrum sint.
+      \end{inspercallout}
+    }
+\end{frame}
+
+% 13. Paleta aplicada a gráfico ----------------------------------------------
+\begin{frame}[t]{Uso de cores em gráficos}
+  \framesubtitle{Gráficos}
+
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{.493\textwidth}
+      \insperpalette
+    \end{column}
+    \begin{column}{.43\textwidth}
+      \noindent\makebox[0pt][l]{%
+        \hspace*{-.044\paperwidth}%
+        \begin{minipage}[t]{.401\paperwidth}
+          \centering
+          \vspace*{-6mm}
+          \begin{tikzpicture}
+            \begin{axis}[
+              insper chart,
+              width=\linewidth,
+              height=43mm,
+              ybar,
+              bar width=6pt,
+              ymin=0,
+              ymax=9,
+              symbolic x coords={1,2,3,4,5,6,7,8,9},
+              xtick=\empty,
+              ytick={0,1,2,3,4,5,6,7,8,9},
+              enlarge x limits=.08,
+              legend columns=9,
+              legend image post style={xscale=.25,yscale=.6},
+              legend style={
+                at={(.5,-.18)},
+                anchor=north,
+                column sep=.4mm,
+                inner xsep=0pt,
+                inner ysep=0pt,
+                font=\fontsize{5}{5.5}\selectfont
+              }
+            ]
+              \addplot[fill=insperBlack,draw=none,bar shift=0pt]
+                coordinates {(1,8)};\addlegendentry{1}
+              \addplot[fill=insperGreen,draw=none,bar shift=0pt]
+                coordinates {(2,3)};\addlegendentry{2}
+              \addplot[fill=insperRed,draw=none,bar shift=0pt]
+                coordinates {(3,1.4)};\addlegendentry{3}
+              \addplot[fill=insperOrange,draw=none,bar shift=0pt]
+                coordinates {(4,1.2)};\addlegendentry{4}
+              \addplot[fill=insperGreenLight,draw=none,bar shift=0pt]
+                coordinates {(5,4.8)};\addlegendentry{5}
+              \addplot[fill=insperPink,draw=none,bar shift=0pt]
+                coordinates {(6,2.8)};\addlegendentry{6}
+              \addplot[fill=insperPurple,draw=none,bar shift=0pt]
+                coordinates {(7,6.8)};\addlegendentry{7}
+              \addplot[fill=insperPurpleDark,draw=none,bar shift=0pt]
+                coordinates {(8,8)};\addlegendentry{8}
+              \addplot[fill=insperOrangeLight,draw=none,bar shift=0pt]
+                coordinates {(9,2)};\addlegendentry{9}
+            \end{axis}
+          \end{tikzpicture}
+        \end{minipage}%
+      }\par
+
+      \vspace{8mm}
+      \insperremembercolors
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% 14. Paleta aplicada a tabela ------------------------------------------------
+\begin{frame}[t]{Tabelas}
+  \framesubtitle{Tabelas}
+
+  \begin{columns}[T,onlytextwidth]
+    \begin{column}{.493\textwidth}
+      \insperpalette[insperOrange]
+    \end{column}
+    \begin{column}{.43\textwidth}
+      \insperTableExamples
+
+      \vspace{5.4mm}
+      \insperremembercolors[insperOrange]
+    \end{column}
+  \end{columns}
+\end{frame}
+
+\end{document}
